@@ -1,8 +1,8 @@
 # Rendered into dbpprt/homebrew-tap Casks/dieter-app.rb by `fastlane promote` from
 # config/identity.json and the promoted release. Edit this template, not the tap.
 cask "dieter-app" do
-  version "0.7.472"
-  sha256 "fd894864287ee84e37341f5b1fc748cbcfb1803f2eab23fb58967b9e15b7d594"
+  version "0.7.473"
+  sha256 "d91107f3976591484cc9cb3bb8148b90474df3f3bd331e138b178d23a3417e98"
 
   url "https://github.com/dbpprt/dieter/releases/download/v#{version}/Dieter-macOS-arm64.zip"
   name "Dieter"
