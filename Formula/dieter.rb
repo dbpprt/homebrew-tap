@@ -3,9 +3,9 @@
 class Dieter < Formula
   desc "Local daemon for durable AI coding-agent conversations"
   homepage "https://github.com/dbpprt/dieter"
-  url "https://github.com/dbpprt/dieter/releases/download/v0.7.481/dieter-darwin-arm64.tar.gz"
-  version "0.7.481"
-  sha256 "db3c477e0b3953be4285e3d68709ec41e46a2006a02f91841f265d25b7d3159c"
+  url "https://github.com/dbpprt/dieter/releases/download/v0.7.482/dieter-darwin-arm64.tar.gz"
+  version "0.7.482"
+  sha256 "c809975e7d0af4cf082bfb429981364aecd54db6d3d2f997ccd5fa6a146a9429"
   license "MIT"
 
   depends_on arch: :arm64
